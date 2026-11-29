@@ -16,6 +16,7 @@
 #include <wchar.h>
 
 #include "resource.h"
+#include "EventToken.h"
 #include "WebView2.h"
 
 #define APP_DIR_NAME   L"BiorreactorSerpentin"

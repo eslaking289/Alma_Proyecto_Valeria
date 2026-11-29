@@ -97,6 +97,10 @@ npm run build
 
 El ejecutable actual no está firmado. El flujo manual `.github/workflows/sign-windows.yml` firma el binario y lo publica en `audit/cleanup-improvements` cuando GitHub Actions tiene los secretos `WINDOWS_SIGNING_CERTIFICATE_BASE64` (un PFX codificado en Base64) y `WINDOWS_SIGNING_CERTIFICATE_PASSWORD`. Se necesita un certificado de firma emitido por una autoridad de confianza; uno autofirmado no elimina la advertencia. SmartScreen podría seguir mostrando avisos mientras el editor y el archivo reúnen reputación.
 
+## Aviso de Microsoft Defender SmartScreen
+
+El ejecutable distribuido no está firmado. En la primera descarga, Windows puede mostrar «Windows protegió su PC». Si descargaste el archivo desde este repositorio y verificaste que sea el EXE esperado, selecciona **Más información → Ejecutar de todas formas**. Esta decisión se aplica a ese archivo en esa computadora; no desactives SmartScreen globalmente. En equipos administrados, la política de la organización puede impedir continuar. [Más información sobre la reputación de SmartScreen](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+
 ## Licencia y contacto
 
 - Licencia: [COMPLETAR].

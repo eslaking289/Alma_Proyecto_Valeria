@@ -93,6 +93,10 @@ npm run build
     └── hooks/usePWAInstall.ts             # Gestión del evento beforeinstallprompt y modo standalone
 ```
 
+## Firma digital y SmartScreen
+
+El ejecutable actual no está firmado. El flujo manual `.github/workflows/sign-windows.yml` firma el binario y lo publica en `audit/cleanup-improvements` cuando GitHub Actions tiene los secretos `WINDOWS_SIGNING_CERTIFICATE_BASE64` (un PFX codificado en Base64) y `WINDOWS_SIGNING_CERTIFICATE_PASSWORD`. Se necesita un certificado de firma emitido por una autoridad de confianza; uno autofirmado no elimina la advertencia. SmartScreen podría seguir mostrando avisos mientras el editor y el archivo reúnen reputación.
+
 ## Licencia y contacto
 
 - Licencia: [COMPLETAR].

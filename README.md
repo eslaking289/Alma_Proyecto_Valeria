@@ -1,6 +1,8 @@
 # Biorreactor Serpentín
 
-Simulador interactivo de fermentación aeróbica y diseño térmico de biorreactor con serpentín helicoidal, empaquetado como aplicación web progresiva (PWA) y ejecutable nativo ligero para **Windows de 64 bits** sin dependencias ni Electron.
+Simulador interactivo de fermentación aeróbica y diseño térmico de biorreactor con serpentín helicoidal, empaquetado como aplicación web progresiva (PWA) y ejecutable nativo ligero para **Windows de 64 bits**, sin instalar Node.js ni Electron en el equipo de destino.
+
+![Lenguaje principal](https://img.shields.io/github/languages/top/eslaking289/Alma_Proyecto_Valeria)
 
 ---
 
@@ -90,3 +92,8 @@ npm run build
     ├── App.tsx                            # Cabecera de navegación y visor del simulador
     └── hooks/usePWAInstall.ts             # Gestión del evento beforeinstallprompt y modo standalone
 ```
+
+## Licencia y contacto
+
+- Licencia: [COMPLETAR].
+- Autor o contacto: [COMPLETAR].

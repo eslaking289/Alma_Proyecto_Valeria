@@ -1,0 +1,6 @@
+{
+  "name": "Biorreactor Serpentín",
+  "description": "Simulador y diseñador de biorreactor con serpentín helicoidal para fermentación aeróbica, con distribución nativa Windows x64 (.exe) sin conexión.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
